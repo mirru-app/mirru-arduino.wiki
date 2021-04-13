@@ -34,7 +34,7 @@ Here are the files :
 
 - Modified Motor cover ( we had to modify the motor cover in order to be able to fit the Feather Esp32 arduino board inside the hand ) 
 
-[Right Hand Version](https://github.com/mirru-app/mirru-arduino/blob/main/Right%20Hand%20Motor%20Cap.stl) -- [Left Hand Version](https://github.com/mirru-app/mirru-arduino/blob/main/Left%20Hand%20motor%20cap.stl)
+[Right Hand Version](https://github.com/mirru-app/mirru-arduino/blob/main/Right%20Hand%20motor%20cap.stl) -- [Left Hand Version](https://github.com/mirru-app/mirru-arduino/blob/main/Left%20Hand%20motor%20cap.stl)
 
 
 - Modified Palm cover ( we had to modify the Palm so that we could fit the button and Led for our design ) 
