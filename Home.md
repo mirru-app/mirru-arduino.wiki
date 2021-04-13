@@ -1,8 +1,8 @@
-Welcome to the Mirru-arduino wiki!
+# Welcome to the Mirru-arduino wiki!
 
 Here we will go over the basics of 3D printing and assembling the Brunel Hand.
 
-**1. Getting Started**
+## **1. Getting Started**
 
 First you need to head over to [this link on thingiverse](https://www.thingiverse.com/thing:3000641/files) and read all about the Brunel Hand.
 Here are some things you need to know in order to make a Prosthetic Hand that is compatible with our project : 
@@ -20,7 +20,7 @@ If you want to build our version of the Brunel Hand, here are the additional par
 - [3v Linear Voltage Regulator](https://www.adafruit.com/product/2165)
 
 
-**2. 3D Printing the Brunel Hand**
+## **2. 3D Printing the Brunel Hand**
 
 Choose which model you want to print ( right hand or left hand ) and print all the necessary components. You can find a list of all the components needed in the assembly instructions on the Thingiverse page. 
 We had to modify some files a little bit so that it would fit our project, so instead of printing the version you can find on thingiverse, you should print the versions available in this repository. 
@@ -43,7 +43,7 @@ Here are the files :
 
 
 
-**3. Assembling the Brunel Hand**
+## **3. Assembling the Brunel Hand**
 
 
 
